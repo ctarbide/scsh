@@ -5,6 +5,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <time.h> /* for time() */
 #include <sys/signal.h>
 #include <signal.h>
 #include <sys/types.h>
