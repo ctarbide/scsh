@@ -1,11 +1,12 @@
 *.so
 *.o
 go
-configure
-config.*
 scsh.image
 scsh
 autom4te.cache
 Makefile
 *.dSYM
 *.sexpr
+/c/config.h
+/config.log
+/config.status

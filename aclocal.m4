@@ -8,11 +8,8 @@ AC_DEFUN([S48_LDFLAGS], [dnl
 	AC_MSG_CHECKING([-rdynamic])
 	oldLDFLAGS="$LDFLAGS"
 	LDFLAGS="$LDFLAGS -rdynamic"
-	AC_TRY_RUN([int main() { return 0;}],
-		[AC_MSG_RESULT(yes)],
-		[AC_MSG_RESULT(no)
-			LDFLAGS="$oldLDFLAGS"],
-		[AC_MSG_RESULT(no)
+	AC_RUN_IFELSE([AC_LANG_SOURCE([[int main() { return 0;}]])],[AC_MSG_RESULT(yes)],[AC_MSG_RESULT(no)
+			LDFLAGS="$oldLDFLAGS"],[AC_MSG_RESULT(no)
 			LDFLAGS="$oldLDFLAGS"])
 ])dnl
 ### s48_ldflags.m4 ends here

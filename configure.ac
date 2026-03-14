@@ -1,7 +1,7 @@
 #                                               -*- Autoconf -*-
 # Process this file with autoconf to produce a configure script.
 
-AC_INIT([scsh], [0.7], [roderyc@gmail.com])
+AC_INIT([scsh],[0.7],[roderyc@gmail.com])
 AC_CONFIG_HEADERS([c/config.h])
 AC_CANONICAL_HOST
 
